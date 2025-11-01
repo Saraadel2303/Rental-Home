@@ -1,0 +1,233 @@
+{
+  "homes": [
+    {
+      "id": "1",
+      "title": "Modern Apartment in Downtown",
+      "category": "apartment",
+      "address": "123 Main Street, Cairo",
+      "price": 5000,
+      "rooms": 3,
+      "bathrooms": 2,
+      "area": 120,
+      "image": "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg"
+    },
+    {
+      "id": "2",
+      "title": "Spacious Villa with Garden",
+      "category": "villa",
+      "address": "45 Garden Avenue, Maadi",
+      "price": 12000,
+      "rooms": 5,
+      "bathrooms": 3,
+      "area": 300,
+      "image": "https://images.pexels.com/photos/1571459/pexels-photo-1571459.jpeg"
+    },
+    {
+      "id": "3",
+      "title": "Cozy Office Space",
+      "category": "office",
+      "address": "12 Business Street, Cairo",
+      "price": 8000,
+      "rooms": 4,
+      "bathrooms": 2,
+      "area": 200,
+      "image": "https://images.pexels.com/photos/380768/pexels-photo-380768.jpeg"
+    },
+    {
+      "id": "4",
+      "title": "Luxury Apartment with Balcony",
+      "category": "apartment",
+      "address": "78 Nile Street, Giza",
+      "price": 7000,
+      "rooms": 3,
+      "bathrooms": 2,
+      "area": 150,
+      "image": "https://images.pexels.com/photos/1428348/pexels-photo-1428348.jpeg"
+    },
+    {
+      "id": "5",
+      "title": "Modern Villa near the Club",
+      "category": "villa",
+      "address": "56 Palm Street, Heliopolis",
+      "price": 15000,
+      "rooms": 6,
+      "bathrooms": 4,
+      "area": 400,
+      "image": "https://images.pexels.com/photos/5563472/pexels-photo-5563472.jpeg"
+    },
+    {
+      "id": "6",
+      "title": "Small Office for Startup",
+      "category": "office",
+      "address": "90 Tech Avenue, New Cairo",
+      "price": 6000,
+      "rooms": 2,
+      "bathrooms": 1,
+      "area": 100,
+      "image": "https://images.pexels.com/photos/245240/pexels-photo-245240.jpeg"
+    },
+    {
+      "id": "7",
+      "title": "Elegant Apartment with Sea View",
+      "category": "apartment",
+      "address": "23 Beach Road, Alexandria",
+      "price": 9000,
+      "rooms": 4,
+      "bathrooms": 3,
+      "area": 180,
+      "image": "https://images.pexels.com/photos/1457841/pexels-photo-1457841.jpeg"
+    },
+    {
+      "id": "8",
+      "title": "Classic Villa with Private Pool",
+      "category": "villa",
+      "address": "11 Palm Grove, New Cairo",
+      "price": 20000,
+      "rooms": 7,
+      "bathrooms": 5,
+      "area": 500,
+      "image": "https://images.pexels.com/photos/2480608/pexels-photo-2480608.jpeg"
+    },
+    {
+      "id": "9",
+      "title": "Shared Office Space Downtown",
+      "category": "office",
+      "address": "34 Market Street, Cairo",
+      "price": 7000,
+      "rooms": 3,
+      "bathrooms": 2,
+      "area": 150,
+      "image": "https://images.pexels.com/photos/221537/pexels-photo-221537.jpeg"
+    },
+    {
+      "id": "10",
+      "title": "Penthouse Apartment with Terrace",
+      "category": "apartment",
+      "address": "99 Sky Lane, Giza",
+      "price": 12000,
+      "rooms": 5,
+      "bathrooms": 3,
+      "area": 220,
+      "image": "https://images.pexels.com/photos/584399/living-room-couch-interior-room-584399.jpeg"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Modern Apartment in Downtown",
+      "category": "apartment",
+      "address": "123 Main Street, Cairo",
+      "price": 5000,
+      "rooms": 3,
+      "bathrooms": 2,
+      "area": 120,
+      "image": "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg"
+    },
+    {
+      "id": "2",
+      "title": "Spacious Villa with Garden",
+      "category": "villa",
+      "address": "45 Garden Avenue, Maadi",
+      "price": 12000,
+      "rooms": 5,
+      "bathrooms": 3,
+      "area": 300,
+      "image": "https://images.pexels.com/photos/1571459/pexels-photo-1571459.jpeg"
+    },
+    {
+      "id": "3",
+      "title": "Cozy Office Space",
+      "category": "office",
+      "address": "12 Business Street, Cairo",
+      "price": 8000,
+      "rooms": 4,
+      "bathrooms": 2,
+      "area": 200,
+      "image": "https://images.pexels.com/photos/380768/pexels-photo-380768.jpeg"
+    },
+    {
+      "id": "4",
+      "title": "Luxury Apartment with Balcony",
+      "category": "apartment",
+      "address": "78 Nile Street, Giza",
+      "price": 7000,
+      "rooms": 3,
+      "bathrooms": 2,
+      "area": 150,
+      "image": "https://images.pexels.com/photos/1428348/pexels-photo-1428348.jpeg"
+    },
+    {
+      "id": "5",
+      "title": "Modern Villa near the Club",
+      "category": "villa",
+      "address": "56 Palm Street, Heliopolis",
+      "price": 15000,
+      "rooms": 6,
+      "bathrooms": 4,
+      "area": 400,
+      "image": "https://images.pexels.com/photos/5563472/pexels-photo-5563472.jpeg"
+    },
+    {
+      "id": "6",
+      "title": "Small Office for Startup",
+      "category": "office",
+      "address": "90 Tech Avenue, New Cairo",
+      "price": 6000,
+      "rooms": 2,
+      "bathrooms": 1,
+      "area": 100,
+      "image": "https://images.pexels.com/photos/245240/pexels-photo-245240.jpeg"
+    },
+    {
+      "id": "7",
+      "title": "Elegant Apartment with Sea View",
+      "category": "apartment",
+      "address": "23 Beach Road, Alexandria",
+      "price": 9000,
+      "rooms": 4,
+      "bathrooms": 3,
+      "area": 180,
+      "image": "https://images.pexels.com/photos/1457841/pexels-photo-1457841.jpeg"
+    },
+    {
+      "id": "8",
+      "title": "Classic Villa with Private Pool",
+      "category": "villa",
+      "address": "11 Palm Grove, New Cairo",
+      "price": 20000,
+      "rooms": 7,
+      "bathrooms": 5,
+      "area": 500,
+      "image": "https://images.pexels.com/photos/2480608/pexels-photo-2480608.jpeg"
+    },
+    {
+      "id": "9",
+      "title": "Shared Office Space Downtown",
+      "category": "office",
+      "address": "34 Market Street, Cairo",
+      "price": 7000,
+      "rooms": 3,
+      "bathrooms": 2,
+      "area": 150,
+      "image": "https://images.pexels.com/photos/221537/pexels-photo-221537.jpeg"
+    },
+    {
+      "id": "10",
+      "title": "Penthouse Apartment with Terrace",
+      "category": "apartment",
+      "address": "99 Sky Lane, Giza",
+      "price": 12000,
+      "rooms": 5,
+      "bathrooms": 3,
+      "area": 220,
+      "image": "https://images.pexels.com/photos/584399/living-room-couch-interior-room-584399.jpeg"
+    }
+  ],
+  "cart": [
+    {
+      "id": "4951",
+      "productId": "2",
+      "quantity": 3
+    }
+  ]
+}
